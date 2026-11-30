@@ -1,8 +1,8 @@
 # Hi, I'm Vaziya Karim 👋
 
-### B.Tech CSE Student | Python | JAVA | SQL | Data Analysis
+### B.Tech CSE Student | Python | JAVA | SQL | Data Analysis | Software development
 
-I'm a Computer Science student interested in programming, data analysis, and building practical software projects while continuously improving my technical skills.
+I'm a Computer Science student interested in programming, data analysis, software development and building practical software projects while continuously improving my technical skills.
 
 ## 💡 Goals
 - Learning and practicing Artificial Intelligence and Machine Learning concepts
@@ -13,10 +13,11 @@ I'm a Computer Science student interested in programming, data analysis, and bui
 * Python
 * Java
 * SQL
+* ML
 * Data Analysis
 * Pandas & NumPy
 * HTML, CSS, JavaScript (Basics)
-
+* SDLC
 ## 🚀 Projects
 
 * **Student Churn Prediction** — Machine learning project for predicting student retention using Python and data analysis
